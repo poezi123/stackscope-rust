@@ -25,7 +25,8 @@ gcc -g -O0 -fno-omit-frame-pointer main.c -o main
 Currently supports Linux x86-64 ELF binaries. Rust/Cargo is required to build the engine.
 
 StackScope performs static analysis, not live memory inspection.
-
+# Visual Studio Marketplace Link
+https://marketplace.visualstudio.com/items?itemName=LeonPelzmann.stackscope-rust
 ## License
 
 MIT
