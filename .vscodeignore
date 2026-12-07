@@ -1,0 +1,5 @@
+.vscode/**
+.gitignore
+engine/target/**
+!engine/target/release/stackscope-engine
+**/*.vsix
