@@ -1,9 +1,10 @@
 {
   "name": "stackscope-rust",
+  "icon": "logo.png",
   "displayName": "StackScope – Rust Stack Visualizer",
   "description": "Visualize native stack frames and compiler-derived offsets from DWARF/CFI.",
-  "version": "0.1.0",
-  "publisher": "stackscope-local",
+  "version": "0.1.2",
+  "publisher": "LeonPelzmann",
   "license": "MIT",
   "engines": { "vscode": "^1.85.0" },
   "categories": ["Visualization", "Programming Languages", "Debuggers"],
